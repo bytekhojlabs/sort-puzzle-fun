@@ -15,6 +15,23 @@ The policy is published with GitHub Pages:
 | --- | --- |
 | `index.html` | The published Privacy Policy page (source for GitHub Pages) |
 
+## What the policy declares
+
+The policy mirrors the Google Play **Data safety** declaration for `com.sortpuzzlefun.game`, which
+covers the data the Google Mobile Ads SDK collects automatically:
+
+| Play data type | Play purpose |
+| --- | --- |
+| Location → Approximate location | Analytics, Advertising or marketing, Fraud prevention, security, and compliance |
+| App activity → App interactions | Analytics, Advertising or marketing, Fraud prevention, security, and compliance |
+| App info and performance → Crash logs | Analytics, Advertising or marketing, Fraud prevention, security, and compliance |
+| App info and performance → Diagnostics | Analytics, Advertising or marketing, Fraud prevention, security, and compliance |
+| Device or other IDs → Device or other IDs | Analytics, Advertising or marketing, Fraud prevention, security, and compliance |
+
+Collected **and** shared, not processed ephemerally, and treated as required data collection (it cannot
+be switched off from inside the app). If the app's ad stack, target audience or data types change,
+update this table and `index.html` together.
+
 ## Editing the policy
 
 1. Edit `index.html`.
