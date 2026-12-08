@@ -32,6 +32,10 @@ Collected **and** shared, not processed ephemerally, and treated as required dat
 be switched off from inside the app). If the app's ad stack, target audience or data types change,
 update this table and `index.html` together.
 
+The app **does not offer any in-app purchases** and has no Play Billing product, so the policy states
+that no purchase or payment data is ever collected. If a purchase is added later, update `index.html`
+(section 1.3, 3 and 4) and the Play Console store listing description at the same time.
+
 ## Editing the policy
 
 1. Edit `index.html`.
